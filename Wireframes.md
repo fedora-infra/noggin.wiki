@@ -16,6 +16,3 @@
 # Login / Signup Form
 [[wireframes/pngs/signin-signup.png]]
 
-# Login / Signup Form
-[[wireframes/pngs/signin-signup.png]]
-
