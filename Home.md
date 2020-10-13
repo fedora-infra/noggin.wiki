@@ -1,1 +1,2 @@
-test
+The Noggin Project will deliver a replacement for the current FAS solution being used for Account Authentication & Authorization in Fedora. This project is also scoped to include the migration of CentOS Accounts under this solution so that CPE team members who maintain and run this service for both infrastructures only have to run and maintain one application to do so.
+The project is estimated to be completed by January 29th 2021.
